@@ -1,0 +1,2688 @@
+[
+  {
+    "id": "p001",
+    "name": "KEO DÁN TỔNG HỢP (Metalize)",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p002",
+    "name": "PINK LFR",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Hồng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p003",
+    "name": "KC  030",
+    "category": "Camai & hiệu ứng",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p004",
+    "name": "ROSE 20",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Hồng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p005",
+    "name": "mực in henckley",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p006",
+    "name": "Chướng F",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p007",
+    "name": "GREEN LFH",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh lá",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p008",
+    "name": "BIN 999",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p009",
+    "name": "KEO XANH LÁ DẦU",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "Xanh lá",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p010",
+    "name": "KEO CP",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p011",
+    "name": "CG 410",
+    "category": "Camai & hiệu ứng",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p012",
+    "name": "CG 225",
+    "category": "Camai & hiệu ứng",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p013",
+    "name": "C50 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p014",
+    "name": "CG 419",
+    "category": "Camai & hiệu ứng",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p015",
+    "name": "B0702 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p016",
+    "name": "MỰC IN CYAN",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "Xanh dương",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p017",
+    "name": "MỰC IN WHITE",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "Trắng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p018",
+    "name": "YELLOW 402",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Vàng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p019",
+    "name": "Bac deo nhat",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p020",
+    "name": "MỰC IN YELLOW",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Vàng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p021",
+    "name": "BIN 816",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p022",
+    "name": "811",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p023",
+    "name": "KEO BAN DAU",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p024",
+    "name": "YELLOW DẠ QUANG",
+    "category": "Màu nước",
+    "effects": [
+      "Dạ quang"
+    ],
+    "color": "Vàng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p025",
+    "name": "C50 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p026",
+    "name": "G2104-3 128",
+    "category": "Camai & hiệu ứng",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p027",
+    "name": "B0908 24",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "24"
+  },
+  {
+    "id": "p028",
+    "name": "Deo Bong discharge",
+    "category": "Cần phân loại",
+    "effects": [
+      "Giả Discharge"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p029",
+    "name": "B1000 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p030",
+    "name": "C03 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p031",
+    "name": "CAMAI 028",
+    "category": "Camai & hiệu ứng",
+    "effects": [
+      "Ánh kim"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p032",
+    "name": "B0705 24",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "24"
+  },
+  {
+    "id": "p033",
+    "name": "B0203 40",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "40"
+  },
+  {
+    "id": "p034",
+    "name": "BIN 015",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p035",
+    "name": "MỰC IN A34",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p036",
+    "name": "MỰC IN MAGENTA",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "Hồng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p037",
+    "name": "LB101 40",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "40"
+  },
+  {
+    "id": "p038",
+    "name": "KEO XANH CHỤP GIẤY",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p039",
+    "name": "B0204 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p040",
+    "name": "GLITTER MIXED",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p041",
+    "name": "MỰC IN TRANSPATRENT WHITE",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "Trắng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p042",
+    "name": "Màu nước",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p043",
+    "name": "Mực in PU",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p044",
+    "name": "LB101 24",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "24"
+  },
+  {
+    "id": "p045",
+    "name": "B0100 40",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "40"
+  },
+  {
+    "id": "p046",
+    "name": "B0500 96",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "96"
+  },
+  {
+    "id": "p047",
+    "name": "B0203 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p048",
+    "name": "B0314 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p049",
+    "name": "KEO PHÁ MÀN",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p050",
+    "name": "YELLOW WF-80",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Vàng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p051",
+    "name": "KEO D1",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p052",
+    "name": "B0203 24",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "24"
+  },
+  {
+    "id": "p053",
+    "name": "B0100 96",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "96"
+  },
+  {
+    "id": "p054",
+    "name": "BLACK 028",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Đen",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p055",
+    "name": "CG 035 NEW",
+    "category": "Camai & hiệu ứng",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p056",
+    "name": "VIOLET 435",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Tím",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p057",
+    "name": "YELLOW 2R CONC",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Vàng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p058",
+    "name": "Chướng Dầu",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p059",
+    "name": "Bóng St 65",
+    "category": "Cần phân loại",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p060",
+    "name": "VIOLET F3B",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Tím",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p061",
+    "name": "YELLOW FG CONC",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Vàng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p062",
+    "name": "YELLOW HR",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Vàng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p063",
+    "name": "B0813 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p064",
+    "name": "B0100 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p065",
+    "name": "B0203 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p066",
+    "name": "BLUE 701",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh dương",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p067",
+    "name": "B0502 96",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "96"
+  },
+  {
+    "id": "p068",
+    "name": "B0705 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p069",
+    "name": "YELLOW 10G",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Vàng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p070",
+    "name": "B1002 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p071",
+    "name": "B0100 256",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "256"
+  },
+  {
+    "id": "p072",
+    "name": "039",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p073",
+    "name": "B0206 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p074",
+    "name": "RED WF-83",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Đỏ",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p075",
+    "name": "VIOLET WF-87",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Tím",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p076",
+    "name": "ROSE FBL",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Hồng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p077",
+    "name": "DEO-66",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p078",
+    "name": "B0609 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p079",
+    "name": "tem Mực in PU",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p080",
+    "name": "B1100 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p081",
+    "name": "RED HFTR",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Đỏ",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p082",
+    "name": "B0706 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p083",
+    "name": "RED FGRL",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Đỏ",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p084",
+    "name": "YELLOW L5H",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Vàng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p085",
+    "name": "RED 07",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Đỏ",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p086",
+    "name": "SKY BLUE HH",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh dương",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p087",
+    "name": "CAM DẠ QUANG",
+    "category": "Màu nước",
+    "effects": [
+      "Dạ quang"
+    ],
+    "color": "Cam",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p088",
+    "name": "ROYA BLUE B",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh dương",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p089",
+    "name": "ORANGE RL",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Cam",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p090",
+    "name": "PINK EC CONC",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Hồng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p091",
+    "name": "MAGENTA WF-86",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Hồng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p092",
+    "name": "GREEN WF-81",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh lá",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p093",
+    "name": "NAVY BLUE BB",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh dương",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p094",
+    "name": "MAGENTA LFB",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Hồng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p095",
+    "name": "ROSE FBB",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Hồng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p096",
+    "name": "PINK WF-84",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Hồng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p097",
+    "name": "RED FGN CONC",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Đỏ",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p098",
+    "name": "B0416 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p099",
+    "name": "ORANGE FR-2M",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Cam",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p100",
+    "name": "PC-312",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p101",
+    "name": "Label cho hàng nhập khẩu",
+    "category": "Cần phân loại",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p102",
+    "name": "ORANGE WF-82",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Cam",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p103",
+    "name": "BLUE RT",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh dương",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p104",
+    "name": "B0100 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p105",
+    "name": "BLUE WF-88",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh dương",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p106",
+    "name": "GREEN FB",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh lá",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p107",
+    "name": "BORDEAUX FR",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p108",
+    "name": "BLUE L2G",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh dương",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p109",
+    "name": "BLUE FFGL",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh dương",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p110",
+    "name": "ORANGE LFG",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Cam",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p111",
+    "name": "PC-602",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p112",
+    "name": "BROWN FR",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Nâu",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p113",
+    "name": "GREEN F2R",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh lá",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p114",
+    "name": "PC 503",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p115",
+    "name": "PC-302",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p116",
+    "name": "RED FGRL",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "Đỏ",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p117",
+    "name": "PC 3306",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p118",
+    "name": "PC 502",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p119",
+    "name": "PC 3704",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p120",
+    "name": "PC-702",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p121",
+    "name": "PC 404",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p122",
+    "name": "PC 347",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p123",
+    "name": "PC 3506",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p124",
+    "name": "BLUE F2GL",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh dương",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p125",
+    "name": "BROWN GRT",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Nâu",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p126",
+    "name": "PC 302",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p127",
+    "name": "PC 304",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p128",
+    "name": "OC-555",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p129",
+    "name": "PC 3118",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p130",
+    "name": "PC 202",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p131",
+    "name": "PC 3302",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p132",
+    "name": "NHỦ XANH 9000",
+    "category": "Camai & hiệu ứng",
+    "effects": [
+      "Ánh kim"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p133",
+    "name": "PC 3602",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p134",
+    "name": "PC 506",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p135",
+    "name": "NHỦ ĐỎ 9000",
+    "category": "Camai & hiệu ứng",
+    "effects": [
+      "Ánh kim"
+    ],
+    "color": "Đỏ",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p136",
+    "name": "CHƯỚNG LFA",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p137",
+    "name": "PC 3404",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p138",
+    "name": "CHƯỚNG ANH",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p139",
+    "name": "CHƯỚNG DẦU",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p140",
+    "name": "OC-666",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p141",
+    "name": "EL 006",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p142",
+    "name": "3D PC-3119",
+    "category": "Mực in Plastisol",
+    "effects": [
+      "Nổi 3D"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p143",
+    "name": "KEO PHÁ MÀN",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p144",
+    "name": "3D PC-3503",
+    "category": "Mực in Plastisol",
+    "effects": [
+      "Nổi 3D"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p145",
+    "name": "EL 002",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p146",
+    "name": "3702",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p147",
+    "name": "3D PC-3312",
+    "category": "Mực in Plastisol",
+    "effects": [
+      "Nổi 3D"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p148",
+    "name": "PC 3202",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p149",
+    "name": "EL 008",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p150",
+    "name": "3D PC-3504",
+    "category": "Mực in Plastisol",
+    "effects": [
+      "Nổi 3D"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p151",
+    "name": "CHƯỚNG ANH GM",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p152",
+    "name": "239",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p153",
+    "name": "NỔI-115",
+    "category": "Mực in Poly",
+    "effects": [
+      "Nổi 3D"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p154",
+    "name": "CHƯỚNG ANH PTF",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p155",
+    "name": "PC 306",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p156",
+    "name": "KEO-PU",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p157",
+    "name": "3D EL-3122",
+    "category": "Mực in Plastisol",
+    "effects": [
+      "Nổi 3D"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p158",
+    "name": "ÉP NHỦ 91 1KG",
+    "category": "Mực in Poly",
+    "effects": [
+      "Ép nhũ",
+      "Ánh kim"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "1KG",
+    "sizeHint": ""
+  },
+  {
+    "id": "p159",
+    "name": "ROSE FBL",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Hồng",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p160",
+    "name": "KEO DÁN TỔNG HỢP",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p161",
+    "name": "DẺO NHẬT",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p162",
+    "name": "KT35",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p163",
+    "name": "LẮ  KÊ",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p164",
+    "name": "LẮC KÊ",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p165",
+    "name": "3D EL-3111",
+    "category": "Mực in Plastisol",
+    "effects": [
+      "Nổi 3D"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p166",
+    "name": "DẺO SW66",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p167",
+    "name": "DẺO PHA 92-93",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p168",
+    "name": "DẺO pvc-27.32",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p169",
+    "name": "DẺO SW102",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p170",
+    "name": "NỔI 115 CC",
+    "category": "Mực in Poly",
+    "effects": [
+      "Nổi 3D"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p171",
+    "name": "KEO 416",
+    "category": "Keo & phụ trợ",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p172",
+    "name": "DẺO 927 5kg",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "5KG",
+    "sizeHint": ""
+  },
+  {
+    "id": "p173",
+    "name": "DẺO SW-202",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p174",
+    "name": "DẺO GIẢ DISCHARGE",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo",
+      "Giả Discharge"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p175",
+    "name": "DẺO-PHA",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p176",
+    "name": "ÉP NHUNG 112",
+    "category": "Mực in Poly",
+    "effects": [
+      "Ép nhung"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p177",
+    "name": "DẺO JIN-21.26",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p178",
+    "name": "PC 801",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p179",
+    "name": "DẺO 1-10",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p180",
+    "name": "F-53",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p181",
+    "name": "F-52",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p182",
+    "name": "PC 3304",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p183",
+    "name": "DẺO 11-20",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p184",
+    "name": "DẺO 036 5KG",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "5KG",
+    "sizeHint": ""
+  },
+  {
+    "id": "p185",
+    "name": "DẺO 039",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p186",
+    "name": "S-02",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p187",
+    "name": "DẺO  NHUNG",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p188",
+    "name": "DẺO 027 1kg",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "1KG",
+    "sizeHint": ""
+  },
+  {
+    "id": "p189",
+    "name": "CHỐNG NHIỄM MÀU AS-650E",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p190",
+    "name": "CHỐNG NHIỄM MÀU",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p191",
+    "name": "BÓNG-ST101",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p192",
+    "name": "BÓNG 58-67",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p193",
+    "name": "BÓNG PHỦ 8",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p194",
+    "name": "BÓNG-ST55",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p195",
+    "name": "PSA 200",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p196",
+    "name": "BÓNG 811",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p197",
+    "name": "BÓNG 44-53",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p198",
+    "name": "C03",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p199",
+    "name": "BÓNG CAO",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p200",
+    "name": "BÓNG-ST65 1KG",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "1KG",
+    "sizeHint": ""
+  },
+  {
+    "id": "p201",
+    "name": "BÓNG  NHUNG",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p202",
+    "name": "BẠC CHỚP 2274",
+    "category": "Camai & hiệu ứng",
+    "effects": [
+      "Ánh kim"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p203",
+    "name": "BÓNG 027",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p204",
+    "name": "BIN 105-108",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p205",
+    "name": "G5104 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p206",
+    "name": "BÓNG NHẬT",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p207",
+    "name": "PT0100 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p208",
+    "name": "DẺO 927 1kg",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "1KG",
+    "sizeHint": ""
+  },
+  {
+    "id": "p209",
+    "name": "PT0306 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p210",
+    "name": "GT705 64 TQ",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p211",
+    "name": "G3404 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p212",
+    "name": "DẺO 036 1KG",
+    "category": "Mực in Poly",
+    "effects": [
+      "Dẻo"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "1KG",
+    "sizeHint": ""
+  },
+  {
+    "id": "p213",
+    "name": "VÀNG-150",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "Vàng",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p214",
+    "name": "PT0204 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p215",
+    "name": "G3504 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p216",
+    "name": "PT101 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p217",
+    "name": "G3206 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p218",
+    "name": "PT101 24",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "24"
+  },
+  {
+    "id": "p219",
+    "name": "G3203 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p220",
+    "name": "AX21 MAGENTA",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "Hồng",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p221",
+    "name": "B0100 64 TQ",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p222",
+    "name": "AX18 GREEN",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "Xanh lá",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p223",
+    "name": "G3208 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p224",
+    "name": "G3405 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p225",
+    "name": "COSMI123",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p226",
+    "name": "G1001 40",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "40"
+  },
+  {
+    "id": "p227",
+    "name": "PT0203 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p228",
+    "name": "G2104-3 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p229",
+    "name": "G2104-3 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p230",
+    "name": "G3213 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p231",
+    "name": "G5404 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p232",
+    "name": "PT101 40",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "40"
+  },
+  {
+    "id": "p233",
+    "name": "B1002 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p234",
+    "name": "G5107 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p235",
+    "name": "COSMI111",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p236",
+    "name": "CG305M",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p237",
+    "name": "VIOLET 47",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Tím",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p238",
+    "name": "B0204 64",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "64"
+  },
+  {
+    "id": "p239",
+    "name": "PC 660",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p240",
+    "name": "LB101 128",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Đài Loan",
+    "packHint": "",
+    "sizeHint": "128"
+  },
+  {
+    "id": "p241",
+    "name": "BÓNG JiN",
+    "category": "Mực in Poly",
+    "effects": [
+      "Bóng"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p242",
+    "name": "PC 200",
+    "category": "Mực in Plastisol",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p243",
+    "name": "GREEN FYL",
+    "category": "Màu nước",
+    "effects": [],
+    "color": "Xanh lá",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p244",
+    "name": "G01",
+    "category": "Mực in Poly",
+    "effects": [],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p245",
+    "name": "G4001  star",
+    "category": "Kim tuyến",
+    "effects": [
+      "Kim tuyến"
+    ],
+    "color": "",
+    "originHint": "Trung Quốc",
+    "packHint": "",
+    "sizeHint": ""
+  },
+  {
+    "id": "p246",
+    "name": "3D EL-3116",
+    "category": "Mực in Plastisol",
+    "effects": [
+      "Nổi 3D"
+    ],
+    "color": "",
+    "originHint": "",
+    "packHint": "",
+    "sizeHint": ""
+  }
+]

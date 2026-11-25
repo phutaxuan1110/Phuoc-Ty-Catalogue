@@ -1,0 +1,232 @@
+[
+  {
+    "assetId": "gl-0",
+    "description": "SILVER — Bạc",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/legacy/gl-0-silver.webp",
+    "localPath": "assets/images/glitter/legacy/gl-0-silver.webp"
+  },
+  {
+    "assetId": "gl-1",
+    "description": "GOLD — Vàng",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/legacy/gl-1-gold.webp",
+    "localPath": "assets/images/glitter/legacy/gl-1-gold.webp"
+  },
+  {
+    "assetId": "gl-2",
+    "description": "RED — Đỏ",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/legacy/gl-2-red.webp",
+    "localPath": "assets/images/glitter/legacy/gl-2-red.webp"
+  },
+  {
+    "assetId": "gl-3",
+    "description": "BLUE — Xanh dương",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/legacy/gl-3-blue.webp",
+    "localPath": "assets/images/glitter/legacy/gl-3-blue.webp"
+  },
+  {
+    "assetId": "gl-4",
+    "description": "GREEN — Xanh lá",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/legacy/gl-4-green.webp",
+    "localPath": "assets/images/glitter/legacy/gl-4-green.webp"
+  },
+  {
+    "assetId": "gl-5",
+    "description": "PINK — Hồng",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/legacy/gl-5-pink.webp",
+    "localPath": "assets/images/glitter/legacy/gl-5-pink.webp"
+  },
+  {
+    "assetId": "gl-6",
+    "description": "PURPLE — Tím",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/legacy/gl-6-purple.webp",
+    "localPath": "assets/images/glitter/legacy/gl-6-purple.webp"
+  },
+  {
+    "assetId": "gl-7",
+    "description": "HOLOGRAPHIC — Đa sắc",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/legacy/gl-7-holographic.webp",
+    "localPath": "assets/images/glitter/legacy/gl-7-holographic.webp"
+  },
+  {
+    "assetId": "gl-8",
+    "description": "LARGE — Hạt lớn",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/textures/gl-8-large.webp",
+    "localPath": "assets/images/glitter/textures/gl-8-large.webp"
+  },
+  {
+    "assetId": "gl-9",
+    "description": "MEDIUM — Hạt vừa",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/textures/gl-9-medium.webp",
+    "localPath": "assets/images/glitter/textures/gl-9-medium.webp"
+  },
+  {
+    "assetId": "gl-10",
+    "description": "FINE — Hạt mịn",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/textures/gl-10-fine.webp",
+    "localPath": "assets/images/glitter/textures/gl-10-fine.webp"
+  },
+  {
+    "assetId": "gl-11",
+    "description": "ULTRA FINE — Hạt siêu mịn",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/textures/gl-11-ultra-fine.webp",
+    "localPath": "assets/images/glitter/textures/gl-11-ultra-fine.webp"
+  },
+  {
+    "assetId": "gl-12",
+    "description": "HEXAGONAL — Hạt lục giác",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/shapes/gl-12-hexagonal.webp",
+    "localPath": "assets/images/glitter/shapes/gl-12-hexagonal.webp"
+  },
+  {
+    "assetId": "gl-13",
+    "description": "SQUARE — Hạt vuông",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/shapes/gl-13-square.webp",
+    "localPath": "assets/images/glitter/shapes/gl-13-square.webp"
+  },
+  {
+    "assetId": "gl-14",
+    "description": "STAR — Hạt ngôi sao",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/shapes/gl-14-star.webp",
+    "localPath": "assets/images/glitter/shapes/gl-14-star.webp"
+  },
+  {
+    "assetId": "gl-15",
+    "description": "IRREGULAR FLAKES — Hạt dạng mảnh",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/shapes/gl-15-irregular-flakes.webp",
+    "localPath": "assets/images/glitter/shapes/gl-15-irregular-flakes.webp"
+  },
+  {
+    "assetId": "gl-16",
+    "description": "MIXED — Hạt phối trộn",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/shapes/gl-16-mixed.webp",
+    "localPath": "assets/images/glitter/shapes/gl-16-mixed.webp"
+  },
+  {
+    "assetId": "gl-17",
+    "description": "FASHION — Áo thời trang",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/applications/gl-17-fashion.webp",
+    "localPath": "assets/images/glitter/applications/gl-17-fashion.webp"
+  },
+  {
+    "assetId": "gl-18",
+    "description": "LOGO — Logo & chữ",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/applications/gl-18-logo.webp",
+    "localPath": "assets/images/glitter/applications/gl-18-logo.webp"
+  },
+  {
+    "assetId": "gl-19",
+    "description": "DECORATION — Họa tiết trang trí",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/applications/gl-19-decoration.webp",
+    "localPath": "assets/images/glitter/applications/gl-19-decoration.webp"
+  },
+  {
+    "assetId": "gl-20",
+    "description": "DARK FABRIC — Nền vải tối",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/applications/gl-20-dark-fabric.webp",
+    "localPath": "assets/images/glitter/applications/gl-20-dark-fabric.webp"
+  },
+  {
+    "assetId": "gl-21",
+    "description": "LIGHT FABRIC — Nền vải sáng",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/applications/gl-21-light-fabric.webp",
+    "localPath": "assets/images/glitter/applications/gl-21-light-fabric.webp"
+  },
+  {
+    "assetId": "gl-22",
+    "description": "LIGHT REFLECTION — Hiệu ứng dưới ánh sáng",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Not a verified physical sample",
+    "usagePermission": "Generated educational illustration",
+    "imageUrl": "/assets/images/glitter/applications/gl-22-light-reflection.webp",
+    "localPath": "assets/images/glitter/applications/gl-22-light-reflection.webp"
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "assetId": "rubber",
+    "associatedEffect": "Dẻo",
+    "description": "Minh họa bề mặt: Dẻo",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Không phải ảnh thật hoặc mẫu in đã xác minh",
+    "usagePermission": "AI-generated; không chứng minh tính năng sản phẩm",
+    "localPath": "assets/images/effects/effect-rubber.webp",
+    "imageUrl": "/assets/images/effects/effect-rubber.webp"
+  },
+  {
+    "assetId": "gloss",
+    "associatedEffect": "Bóng",
+    "description": "Minh họa bề mặt: Bóng",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Không phải ảnh thật hoặc mẫu in đã xác minh",
+    "usagePermission": "AI-generated; không chứng minh tính năng sản phẩm",
+    "localPath": "assets/images/effects/effect-gloss.webp",
+    "imageUrl": "/assets/images/effects/effect-gloss.webp"
+  },
+  {
+    "assetId": "raised",
+    "associatedEffect": "Nổi 3D",
+    "description": "Minh họa bề mặt: Nổi 3D",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Không phải ảnh thật hoặc mẫu in đã xác minh",
+    "usagePermission": "AI-generated; không chứng minh tính năng sản phẩm",
+    "localPath": "assets/images/effects/effect-raised.webp",
+    "imageUrl": "/assets/images/effects/effect-raised.webp"
+  },
+  {
+    "assetId": "glitter",
+    "associatedEffect": "Kim tuyến",
+    "description": "Minh họa bề mặt: Kim tuyến",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Không phải ảnh thật hoặc mẫu in đã xác minh",
+    "usagePermission": "AI-generated; không chứng minh tính năng sản phẩm",
+    "localPath": "assets/images/effects/effect-glitter.webp",
+    "imageUrl": "/assets/images/effects/effect-glitter.webp"
+  },
+  {
+    "assetId": "foil",
+    "associatedEffect": "Ép nhũ",
+    "description": "Minh họa bề mặt: Ép nhũ",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Không phải ảnh thật hoặc mẫu in đã xác minh",
+    "usagePermission": "AI-generated; không chứng minh tính năng sản phẩm",
+    "localPath": "assets/images/effects/effect-foil.webp",
+    "imageUrl": "/assets/images/effects/effect-foil.webp"
+  },
+  {
+    "assetId": "flock",
+    "associatedEffect": "Ép nhung",
+    "description": "Minh họa bề mặt: Ép nhung",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Không phải ảnh thật hoặc mẫu in đã xác minh",
+    "usagePermission": "AI-generated; không chứng minh tính năng sản phẩm",
+    "localPath": "assets/images/effects/effect-flock.webp",
+    "imageUrl": "/assets/images/effects/effect-flock.webp"
+  },
+  {
+    "assetId": "fluorescent",
+    "associatedEffect": "Dạ quang",
+    "description": "Minh họa bề mặt: Dạ quang",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Không phải ảnh thật hoặc mẫu in đã xác minh",
+    "usagePermission": "AI-generated; không chứng minh tính năng sản phẩm",
+    "localPath": "assets/images/effects/effect-fluorescent.webp",
+    "imageUrl": "/assets/images/effects/effect-fluorescent.webp"
+  },
+  {
+    "assetId": "discharge",
+    "associatedEffect": "Giả Discharge",
+    "description": "Minh họa bề mặt: Giả Discharge",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Không phải ảnh thật hoặc mẫu in đã xác minh",
+    "usagePermission": "AI-generated; không chứng minh tính năng sản phẩm",
+    "localPath": "assets/images/effects/effect-discharge.webp",
+    "imageUrl": "/assets/images/effects/effect-discharge.webp"
+  },
+  {
+    "assetId": "metallic",
+    "associatedEffect": "Ánh kim",
+    "description": "Minh họa bề mặt: Ánh kim",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Không phải ảnh thật hoặc mẫu in đã xác minh",
+    "usagePermission": "AI-generated; không chứng minh tính năng sản phẩm",
+    "localPath": "assets/images/effects/effect-metallic.webp",
+    "imageUrl": "/assets/images/effects/effect-metallic.webp"
+  },
+  {
+    "assetId": "cover",
+    "description": "Bộ minh họa hiệu ứng in",
+    "imageType": "AI-generated educational illustration",
+    "sourceOrganization": "OpenAI image generation",
+    "verificationStatus": "Không phải mẫu thực tế",
+    "usagePermission": "AI-generated",
+    "localPath": "assets/images/cover/cover-materials.webp",
+    "imageUrl": "/assets/images/cover/cover-materials.webp"
+  }
+]

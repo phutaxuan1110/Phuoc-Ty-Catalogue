@@ -1,0 +1,90 @@
+[
+  {
+    "assetId": "swatch-ref-silver",
+    "description": "SILVER — Bạc",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/colors/glitter-silver.webp",
+    "visualTreatment": "Original square composition; WebP encoding",
+    "localPath": "assets/images/glitter/colors/glitter-silver.webp"
+  },
+  {
+    "assetId": "swatch-ref-gold",
+    "description": "GOLD — Vàng",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/colors/glitter-gold.webp",
+    "visualTreatment": "Original square composition; WebP encoding",
+    "localPath": "assets/images/glitter/colors/glitter-gold.webp"
+  },
+  {
+    "assetId": "swatch-ref-red",
+    "description": "RED — Đỏ",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/colors/glitter-red.webp",
+    "visualTreatment": "Original square composition; WebP encoding",
+    "localPath": "assets/images/glitter/colors/glitter-red.webp"
+  },
+  {
+    "assetId": "swatch-ref-holo",
+    "description": "HOLOGRAPHIC — Đa sắc",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/colors/glitter-holographic.webp",
+    "visualTreatment": "Original square composition; WebP encoding",
+    "localPath": "assets/images/glitter/colors/glitter-holographic.webp"
+  },
+  {
+    "assetId": "swatch-gl-3",
+    "description": "BLUE — Xanh dương",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/colors/glitter-blue.webp",
+    "visualTreatment": "Center square crop; WebP encoding",
+    "localPath": "assets/images/glitter/colors/glitter-blue.webp"
+  },
+  {
+    "assetId": "swatch-gl-4",
+    "description": "GREEN — Xanh lá",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/colors/glitter-green.webp",
+    "visualTreatment": "Original square composition; WebP encoding",
+    "localPath": "assets/images/glitter/colors/glitter-green.webp"
+  },
+  {
+    "assetId": "swatch-gl-5",
+    "description": "PINK — Hồng",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/colors/glitter-pink.webp",
+    "visualTreatment": "Original square composition; WebP encoding",
+    "localPath": "assets/images/glitter/colors/glitter-pink.webp"
+  },
+  {
+    "assetId": "swatch-gl-6",
+    "description": "PURPLE — Tím",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/colors/glitter-purple.webp",
+    "visualTreatment": "Original square composition; WebP encoding",
+    "localPath": "assets/images/glitter/colors/glitter-purple.webp"
+  }
+]

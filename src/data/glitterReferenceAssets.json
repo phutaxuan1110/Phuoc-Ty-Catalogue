@@ -1,0 +1,42 @@
+[
+  {
+    "assetId": "ref-silver",
+    "description": "SILVER — Bạc",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/legacy/ref-silver.webp",
+    "localPath": "assets/images/glitter/legacy/ref-silver.webp"
+  },
+  {
+    "assetId": "ref-gold",
+    "description": "GOLD — Vàng",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/legacy/ref-gold.webp",
+    "localPath": "assets/images/glitter/legacy/ref-gold.webp"
+  },
+  {
+    "assetId": "ref-red",
+    "description": "RED — Đỏ",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/legacy/ref-red.webp",
+    "localPath": "assets/images/glitter/legacy/ref-red.webp"
+  },
+  {
+    "assetId": "ref-holo",
+    "description": "HOLOGRAPHIC — Đa sắc",
+    "imageType": "User-provided visual reference",
+    "sourceOrganization": "User-provided reference image",
+    "verificationStatus": "Unverified material reference; not a confirmed product sample",
+    "usagePermission": "Provided for this catalogue update; commercial reuse rights not independently verified",
+    "imageUrl": "/assets/images/glitter/legacy/ref-holo.webp",
+    "localPath": "assets/images/glitter/legacy/ref-holo.webp"
+  }
+]

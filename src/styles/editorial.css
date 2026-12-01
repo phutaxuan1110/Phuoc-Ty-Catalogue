@@ -24,4 +24,11 @@
 @media(max-width:600px){.product-table th,.product-table td{padding:8px 5px;font-size:13px}.product-table .product-category-cell{font-size:12px}.product-row-actions{gap:4px}.product-row-actions button{padding:5px 6px;font-size:12px}.flat-product-items.list .body{gap:8px}.flat-product-items.list .product-row-actions{flex-wrap:wrap}}
 
 .detail-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.detail-actions button{min-height:44px}
-#chapters .toc-sub{padding-left:30px;font-size:.85em;font-weight:400}
+/* Keep the text position stable when the main chapter becomes active. */
+#toc #chapters a,#toc #reviewLink{border-left:3px solid transparent;padding-left:10px;padding-right:10px;white-space:normal;overflow-wrap:break-word}
+#toc #chapters a.active,#toc #reviewLink.active{border-left-color:white}
+
+/* Sidebar shows chapters only. Also cover legacy/cached markup without affecting chapter tabs. */
+#toc #chapters .toc-sub,
+#toc #chapters a[href^="#printing/"],
+#toc #chapters a[href^="#coating/"]{display:none!important}

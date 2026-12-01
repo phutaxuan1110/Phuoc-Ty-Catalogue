@@ -2,7 +2,7 @@ import {readFile} from 'node:fs/promises';
 import {detectInkColor} from '../src/utils/ink-colors.js';
 import {startCatalogue} from '../src/catalogue/runtime.js';
 const data=Object.fromEntries(await Promise.all(['products','photoAssets','glitterAssets','glitterReferenceAssets','glitterSwatchAssets'].map(async n=>[n,JSON.parse(await readFile(new URL('../src/data/'+n+'.json',import.meta.url)))])));
-const nodes=new Map();function node(id){if(!nodes.has(id))nodes.set(id,{innerHTML:'',textContent:'',style:{},classList:{add(){},remove(){},toggle(){}},addEventListener(){},insertAdjacentHTML(_,s){this.innerHTML+=s},querySelectorAll(){return []},querySelector(){return null},scrollIntoView(){}});return nodes.get(id)}
+const nodes=new Map();function node(id){if(!nodes.has(id))nodes.set(id,{innerHTML:'',textContent:'',style:{},classList:{values:new Set(),add(k){this.values.add(k)},remove(k){this.values.delete(k)},toggle(k,force){if(force??!this.values.has(k))this.values.add(k);else this.values.delete(k)},contains(k){return this.values.has(k)}},addEventListener(){},insertAdjacentHTML(_,s){this.innerHTML+=s},querySelectorAll(){return []},querySelector(){return null},scrollIntoView(){}});return nodes.get(id)}
 const listeners={};globalThis.window=globalThis;globalThis.addEventListener=(k,f)=>{listeners[k]=f};globalThis.document={getElementById:node,addEventListener(){},querySelectorAll(){return []},querySelector(){return null},body:node('body'),documentElement:node('html')};globalThis.location={hash:'#home',replace(h){this.hash=h;listeners.hashchange()}};globalThis.localStorage={getItem(){return null},setItem(){}};globalThis.scrollTo=()=>{};globalThis.requestAnimationFrame=f=>f();
 startCatalogue(data);for(const route of ['home','effects','effect/Kim tuyến','ink/0','ink/1','ink/2','glitter','materials','chemicals','tools','blanks','products','review','p/'+data.products[0].id,'favorites','compare','quote/'+data.products[0].id]){location.hash='#'+route;listeners.hashchange();if(!node('app').innerHTML)throw Error(route);console.log('Rendered',route)}
 location.hash='#review';listeners.hashchange();if(!node('results').innerHTML.includes(new Intl.NumberFormat('vi-VN').format(data.products.filter(p=>p.categoryId==='review').length)+' sản phẩm'))throw Error('review count');location.hash='#products';listeners.hashchange();if(!node('results').innerHTML.includes(new Intl.NumberFormat('vi-VN').format(data.products.filter(p=>p.categoryId!=='review').length)+' sản phẩm'))throw Error('A-Z count');setFilter('view','grid');if(!node('results').innerHTML.includes('grid products'))throw Error('grid');setFilter('q','zzzzzzzzzzzz');if(!node('results').innerHTML.includes('0 sản phẩm'))throw Error('search');console.log('Counts, grid and search passed');
@@ -44,7 +44,7 @@ console.log('Color swatches, dropdown, pagination, and all product detail action
 
 const mainChapters=['products','effects','printing','coating','chemicals','tools'];
 route('home');assert(node('app').innerHTML.includes('href="#products"'),'cover CTA');assert(node('pageNum').textContent==='00 / 06','cover indicator');
-for(const [i,r] of mainChapters.entries()){route(r);assert(node('pageNum').textContent===String(i+1).padStart(2,'0')+' / 06','chapter indicator '+r);assert(node('chapters').innerHTML.includes('class="active" href="#'+r+'"'),'active '+r);assert((node('chapters').innerHTML.match(/<a /g)||[]).length===13,'six chapters plus cover and six subcategories');assert(!node('chapters').innerHTML.includes('finder'),'no finder link');turn(1);assert(location.hash==='#'+mainChapters[Math.min(i+1,5)],'next '+r);turn(-1);assert(location.hash==='#'+(mainChapters[i-1]||'home'),'previous '+r)}
+for(const [i,r] of mainChapters.entries()){route(r);assert(node('pageNum').textContent===String(i+1).padStart(2,'0')+' / 06','chapter indicator '+r);assert(node('chapters').innerHTML.includes('class="active" href="#'+r+'"'),'active '+r);assert((node('chapters').innerHTML.match(/<a /g)||[]).length===7,'six main chapters plus cover');assert(!node('chapters').innerHTML.includes('finder'),'no finder link');turn(1);assert(location.hash==='#'+mainChapters[Math.min(i+1,5)],'next '+r);turn(-1);assert(location.hash==='#'+(mainChapters[i-1]||'home'),'previous '+r)}
 for(const r of ['finder','wizard']){route(r);assert(location.hash==='#products','legacy route redirect');assert(node('pageNum').textContent==='01 / 06','legacy indicator')}
 assert(typeof globalThis.setFinder==='undefined','obsolete handler');route('review');assert(node('pageNum').textContent==='— / 06','review indicator');console.log('Six chapters, cover, navigation and legacy redirects passed');
 
@@ -63,3 +63,21 @@ route('effects');assert(node('app').innerHTML.includes('href="#coating/glitter"'
 for(const e of ['Dẻo','Bóng','Nổi 3D','Ép nhũ','Ép nhung','Dạ quang','Giả Discharge','Ánh kim']){route('effect/'+encodeURIComponent(e));assert(ids().every(id=>official.some(p=>p.id===id&&p.effects.includes(e))),'effect pool '+e)}
 route('coating/glitter');for(const label of ['Bộ sưu tập màu sắc','So sánh kết cấu hạt','Hình dạng hạt kim tuyến','Các lựa chọn mã kích thước','Ứng dụng kim tuyến trên thành phẩm'])assert(node('app').innerHTML.includes(label),'glitter content '+label);
 console.log('Hierarchy, detail links, effect recommendation exclusion, image files and glitter content passed');
+
+const mainSidebarRoutes=['home','products','effects','printing','coating','chemicals','tools'];
+const sidebar=()=>node('chapters').innerHTML;
+const sidebarRoutes=()=>[...sidebar().matchAll(/href="#([^"]+)"/g)].map(m=>m[1]);
+const activeSidebarRoutes=()=>[...sidebar().matchAll(/class="active" href="#([^"]+)"/g)].map(m=>m[1]);
+const assertSidebar=expected=>{assert(JSON.stringify(sidebarRoutes())===JSON.stringify(mainSidebarRoutes),'flat sidebar routes');assert(JSON.stringify(activeSidebarRoutes())===JSON.stringify(expected==='review'?[]:[expected]),'single active chapter '+expected);assert(node('reviewLink').classList.contains('active')===(expected==='review'),'review state '+expected);assert(!/toc-sub|<details|<summary|aria-expanded/.test(sidebar()),'no nested sidebar UI')};
+for(const r of ['home','products','effects','chemicals','tools','review']){route(r);assertSidebar(r)}
+for(const [parent,subs] of [['printing',['water-based','solvent-based','uv-ink']],['coating',['glitter','camai','phoi']]]){
+ for(const sub of subs){route(parent+'/'+sub);assertSidebar(parent);assert(node('app').innerHTML.includes('href="#'+parent+'/'+sub+'" aria-current="page"'),'active deep-link '+sub);assert((node('app').innerHTML.match(/aria-current="(?:page|false)"/g)||[]).length===3,'three content tabs '+parent)}
+ route(parent);assert(location.hash==='#'+parent+'/'+subs[0],'parent sidebar default '+parent);assertSidebar(parent);assert(node('app').innerHTML.includes('href="#'+parent+'/'+subs[0]+'" aria-current="page"'),'default tab '+parent)
+ const record=data.products.find(p=>p.subcategoryId===subs[2]);route('p/'+record.id);assertSidebar(parent);
+}
+console.log('Flat eight-item sidebar, single active state, defaults, direct links and all six tab transitions passed');
+
+const sidebarCss=await readFile(new URL('../src/styles/editorial.css',import.meta.url),'utf8');
+for(const selector of ['#toc #chapters .toc-sub','#toc #chapters a[href^="#printing/"]','#toc #chapters a[href^="#coating/"]'])assert(sidebarCss.includes(selector),'legacy sidebar fallback '+selector);
+assert(/#toc #chapters a\[href\^="#coating\/"\]\{display:none!important\}/.test(sidebarCss),'fallback hide declaration');
+console.log('Scoped sidebar CSS fallback verified');

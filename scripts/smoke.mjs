@@ -1,4 +1,5 @@
 import {readFile} from 'node:fs/promises';
+import {detectInkColor} from '../src/utils/ink-colors.js';
 import {startCatalogue} from '../src/catalogue/runtime.js';
 const data=Object.fromEntries(await Promise.all(['products','photoAssets','glitterAssets','glitterReferenceAssets','glitterSwatchAssets'].map(async n=>[n,JSON.parse(await readFile(new URL('../src/data/'+n+'.json',import.meta.url)))])));
 const nodes=new Map();function node(id){if(!nodes.has(id))nodes.set(id,{innerHTML:'',textContent:'',style:{},classList:{add(){},remove(){},toggle(){}},addEventListener(){},insertAdjacentHTML(_,s){this.innerHTML+=s},querySelectorAll(){return []},querySelector(){return null},scrollIntoView(){}});return nodes.get(id)}
@@ -23,8 +24,20 @@ for(const [r,c] of [['ink/0','Mực in gốc nước'],['ink/1','Mực in gốc 
  for(const v of ['grid','list']){setFilter('view',v);assert(JSON.stringify(ids())===JSON.stringify(expected.slice(0,40).map(p=>p.id)),r+' '+v);assert(!markup().includes('<details'),r+' flat');}
  console.log('Flat listing and all pages passed:',r,all.length);
 }
-route('ink/0');setFilter('q','Blue');assert(ids().length>0,'query');setFilter('color','Xanh dương');assert(ids().every(id=>data.products.find(p=>p.id===id).color==='Xanh dương'),'combined filter');clearProductFilters();assert(markup().includes('91 sản phẩm'),'reset');
+route('ink/0');setFilter('q','Blue');assert(ids().length>0,'query');setFilter('color','Xanh dương');assert(ids().every(id=>detectInkColor(data.products.find(p=>p.id===id).name,data.products.find(p=>p.id===id).color)==='Xanh dương'),'combined filter');clearProductFilters();assert(markup().includes('91 sản phẩm'),'reset');
 const first=ids()[0];toggle('favorites',first);assert(markup().includes(`aria-pressed="true" onclick="toggle('favorites','${first}')`),'favorite');
 globalThis.alert=()=>{};for(const id of ids().slice(0,5))toggle('compare',id);assert(node('tray').innerHTML.includes('4/4'),'compare limit');
 route('glitter');const size=data.products.find(p=>p.category==='Kim tuyến'&&p.sizeHint).sizeHint;glitterSize(size);assert(ids().length&&ids().every(id=>data.products.find(p=>p.id===id).sizeHint===size),'size filter');
 console.log('Combined filtering, reset, favorites, comparison limit and size filter passed');
+
+for(const [name,color] of [['BLUE FFG','Xanh dương'],['Blue 701','Xanh dương'],['BROWN GRT','Nâu'],['Bordeaux FR','Đỏ Bordeaux'],['Dark Blue 32','Xanh navy'],['Navy Blue BB','Xanh navy'],['Xanh lá','Xanh lá'],['Mực in Đỏ','Đỏ'],['MAGENTA WF 86','Hồng Magenta'],['Cyan','Xanh Cyan'],['PBT 610 E - Bóng 58 67','']])assert(detectInkColor(name)===color,'color '+name);
+for(const [i,cat] of ['Mực in gốc nước','Mực in gốc dầu','Mực UV'].entries()){
+ const records=data.products.filter(p=>p.category===cat),counts=new Map();for(const p of records){const c=detectInkColor(p.name,p.color);if(c)counts.set(c,(counts.get(c)||0)+1)}
+ route('ink/'+i);const app=node('app').innerHTML;
+ assert((app.match(/data-water-color=/g)||[]).length===counts.size,'swatch total '+cat);
+ for(const [color,count] of counts){assert(app.includes(`<strong>${color}</strong><span>${count} sản phẩm</span>`),'swatch count '+color);chooseWaterColor(color);const all=[];for(let page=0;page<Math.ceil(count/40);page++){if(page)changePage(1);all.push(...ids())}assert(all.length===count&&all.every(id=>{const p=records.find(x=>x.id===id);return p&&detectInkColor(p.name,p.color)===color}),'swatch filter '+color);clearProductFilters();setFilter('color',color);assert(markup().includes(new Intl.NumberFormat('vi-VN').format(count)+' sản phẩm'),'dropdown count '+color);clearProductFilters()}
+ assert(markup().includes(new Intl.NumberFormat('vi-VN').format(records.length)+' sản phẩm'),'full count '+cat);
+ console.log(cat,records.length,'recognized',Array.from(counts.values()).reduce((a,b)=>a+b,0),JSON.stringify(Object.fromEntries(counts)));
+}
+for(const p of data.products){route('p/'+p.id);const app=node('app').innerHTML;assert(!app.includes('Yêu cầu báo giá')&&!app.includes('href="#quote/'),'quote CTA '+p.id);assert(app.includes('Lưu sản phẩm')&&app.includes('So sánh'),'detail actions '+p.id)}
+console.log('Color swatches, dropdown, pagination, and all product detail actions passed');

@@ -1,7 +1,9 @@
-# Báo cáo migration V11
-- 246/246 records, 246 ID duy nhất; so sánh JSON chính xác sau khi loại hai trường source/status.
-- 45 ảnh nhúng, 45 file duy nhất, 0 trùng byte; 13,931,880 byte ảnh. SHA-256 khớp với dữ liệu gốc, tất cả giải mã được bằng Pillow.
-- 10 lớp CSS giữ thứ tự gốc; runtime giữ các override, không tuyên bố đã loại hết mã cũ.
-- Node syntax check: pass. Static build: pass. Smoke render bằng DOM mock: pass 17 route (home, finder, wizard, effects, effect/Kim tuyến, colors, Poly, Plastisol, glitter, Camai, phụ trợ, knowledge, products, p/p161, favorites, compare, quote/p161). Không thay thế kiểm thử tương tác trình duyệt.
-- npm install: fail EAI_AGAIN registry.npmjs.org. npm ci: fail thiếu lockfile. npm run build/preview: fail vite chưa cài. Không có lockfile giả.
-- Chromium: ERR_BLOCKED_BY_ADMINISTRATOR khi điều hướng localhost và URL test. Chưa kiểm thử responsive, visual regression, ảnh tải trong browser, tương tác đầy đủ. Chưa deploy GitHub/Vercel.
+# Kiểm thử V2
+
+- Đối chiếu 2.822 dòng nguồn, 2.821 tên duy nhất; một tên số 7117 chuyển thành chuỗi. 2.441 chính thức theo phân loại V2, 380 cần xác nhận. 279 nhóm nhiều biến thể.
+- Kiểm tra các URL ảnh trong bộ dữ liệu: không có file thiếu.
+- Node syntax và static build: đạt.
+- Smoke test DOM mô phỏng: 18 route, số lượng A–Z và review, chuyển grid và tìm kiếm không kết quả: đạt.
+- Chromium thực tế: môi trường chặn điều hướng (ERR_BLOCKED_BY_ADMINISTRATOR), chưa xác minh giao diện, responsive hoặc tương tác ảnh trong trình duyệt.
+- Vite: npm install offline không có dependency trong cache, chưa chạy build Vite. Dùng static build không cần cài dependency cho Vercel.
+- Chưa deploy GitHub/Vercel, chưa tạo ảnh mới cho nhóm vật tư/phôi; giữ nguyên ảnh hiện có.

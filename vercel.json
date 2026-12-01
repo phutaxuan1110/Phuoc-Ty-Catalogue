@@ -1,6 +1,1 @@
-{
-  "framework": "vite",
-  "installCommand": "npm install",
-  "buildCommand": "npm run build",
-  "outputDirectory": "dist"
-}
+{"framework":null,"installCommand":"echo No dependencies required for static build","buildCommand":"npm run build:static","outputDirectory":"dist"}

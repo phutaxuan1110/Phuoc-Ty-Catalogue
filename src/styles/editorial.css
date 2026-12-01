@@ -7,7 +7,7 @@
 .product-table th,.product-table td{min-width:0;border:0;border-bottom:1px solid var(--line);padding:10px 12px;vertical-align:middle}
 .product-table tbody tr:last-child td{border-bottom:0}
 .product-table .product-name-cell,.product-table .product-category-cell{overflow-wrap:anywhere}
-.product-name-cell a,.product-item-name a{font-weight:600;overflow-wrap:anywhere}
+.product-name{font-weight:400;overflow-wrap:anywhere}
 .product-name-cell a:hover,.product-item-name a:hover{text-decoration:underline;text-underline-offset:3px}
 .product-table .product-action-cell{text-align:right;white-space:nowrap}
 .product-row-actions{display:flex;align-items:center;justify-content:flex-end;gap:7px;flex-shrink:0}

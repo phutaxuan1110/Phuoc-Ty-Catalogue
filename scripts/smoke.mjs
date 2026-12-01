@@ -14,8 +14,10 @@ const sorted=a=>[...a].sort((a,b)=>a.name.localeCompare(b.name,'vi',{numeric:tru
 const official=data.products.filter(p=>p.category!=='Sản phẩm cần xác nhận');
 for(const [r,c] of [['ink/0','Mực in gốc nước'],['ink/1','Mực in gốc dầu'],['ink/2','Mực UV'],['glitter','Kim tuyến'],['materials','Camai, nhũ & vật liệu tạo hiệu ứng'],['chemicals','Keo & hóa chất phụ trợ'],['tools','Vật tư & dụng cụ ngành in'],['blanks','Phôi & bán thành phẩm'],['review','Sản phẩm cần xác nhận'],['products',null]]){
  route(r);const expected=sorted(c?data.products.filter(p=>p.category===c):official);const all=[];
- assert(markup().includes(c?'<th scope="col">Sản phẩm</th><th scope="col" class="product-action-cell">Thao tác</th>':'<th scope="col">Nhóm</th><th scope="col">Sản phẩm</th>'),r+' columns');
+ assert(markup().includes(c?'<th scope="col">Sản phẩm</th><th scope="col" class="product-action-cell">Thao tác</th>':'<th scope="col">Sản phẩm</th><th scope="col">Nhóm</th>'),r+' columns');
  assert(!c||!markup().includes('<th scope="col">Nhóm</th>'),r+' category column');
+ assert(c||/<tr><td class="product-name-cell">[\s\S]*?<\/td><td class="product-category-cell">[\s\S]*?<\/td><td class="product-action-cell">/.test(markup()),r+' row order');
+ assert(markup().includes('class="product-name"'),r+' name class');
  for(let i=0;i<Math.ceil(expected.length/40);i++){if(i)changePage(1);all.push(...ids());assert(!/<details|<summary|dòng \/ nhóm biến thể/.test(markup()),r+' grouping');}
  assert(JSON.stringify(all)===JSON.stringify(expected.map(p=>p.id)),r+' pagination');
  for(const v of ['grid','list']){setFilter('view',v);assert(JSON.stringify(ids())===JSON.stringify(expected.slice(0,40).map(p=>p.id)),r+' '+v);assert(!markup().includes('<details'),r+' flat');}

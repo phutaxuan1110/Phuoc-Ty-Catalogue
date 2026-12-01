@@ -1,5 +1,5 @@
 import {readFile} from 'node:fs/promises';
-import {detectInkColor} from '../src/utils/ink-colors.js';
+import {detectInkColor,INK_COLOR_SWATCHES} from '../src/utils/ink-colors.js';
 import {startCatalogue} from '../src/catalogue/runtime.js';
 const data=Object.fromEntries(await Promise.all(['products','photoAssets','glitterAssets','glitterReferenceAssets','glitterSwatchAssets'].map(async n=>[n,JSON.parse(await readFile(new URL('../src/data/'+n+'.json',import.meta.url)))])));
 const nodes=new Map();function node(id){if(!nodes.has(id))nodes.set(id,{innerHTML:'',textContent:'',style:{},classList:{values:new Set(),add(k){this.values.add(k)},remove(k){this.values.delete(k)},toggle(k,force){if(force??!this.values.has(k))this.values.add(k);else this.values.delete(k)},contains(k){return this.values.has(k)}},addEventListener(){},insertAdjacentHTML(_,s){this.innerHTML+=s},querySelectorAll(){return []},querySelector(){return null},scrollIntoView(){}});return nodes.get(id)}
@@ -30,7 +30,7 @@ globalThis.alert=()=>{};for(const id of ids().slice(0,5))toggle('compare',id);as
 route('glitter');const size=data.products.find(p=>p.category==='Kim tuyến (Glitter)'&&p.sizeHint).sizeHint;glitterSize(size);assert(ids().length&&ids().every(id=>data.products.find(p=>p.id===id).sizeHint===size),'size filter');
 console.log('Combined filtering, reset, favorites, comparison limit and size filter passed');
 
-for(const [name,color] of [['BLUE FFG','Xanh dương'],['Blue 701','Xanh dương'],['BROWN GRT','Nâu'],['Bordeaux FR','Đỏ Bordeaux'],['Dark Blue 32','Xanh navy'],['Navy Blue BB','Xanh navy'],['Xanh lá','Xanh lá'],['Mực in Đỏ','Đỏ'],['MAGENTA WF 86','Hồng Magenta'],['Cyan','Xanh Cyan'],['PBT 610 E - Bóng 58 67','']])assert(detectInkColor(name)===color,'color '+name);
+for(const [name,color] of [['BLUE FFG','Xanh dương'],['Blue 701','Xanh dương'],['BROWN GRT','Nâu'],['Bordeaux FR','Đỏ Bordeaux'],['Dark Blue 32','Xanh navy'],['Navy Blue BB','Xanh navy'],['Xanh lá','Xanh lá'],['Mực in Đỏ','Đỏ'],['MAGENTA WF 86','Hồng'],['Cyan','Xanh Cyan'],['PBT 610 E - Bóng 58 67','']])assert(detectInkColor(name)===color,'color '+name);
 for(const [i,cat] of ['Sản phẩm gốc nước','Sản phẩm gốc dầu (dung môi)','Mực in gốc UV'].entries()){
  const records=data.products.filter(p=>p.category===cat),counts=new Map();for(const p of records){const c=detectInkColor(p.name,p.color);if(c)counts.set(c,(counts.get(c)||0)+1)}
  route('ink/'+i);const app=node('app').innerHTML;
@@ -81,3 +81,16 @@ const sidebarCss=await readFile(new URL('../src/styles/editorial.css',import.met
 for(const selector of ['#toc #chapters .toc-sub','#toc #chapters a[href^="#printing/"]','#toc #chapters a[href^="#coating/"]'])assert(sidebarCss.includes(selector),'legacy sidebar fallback '+selector);
 assert(/#toc #chapters a\[href\^="#coating\/"\]\{display:none!important\}/.test(sidebarCss),'fallback hide declaration');
 console.log('Scoped sidebar CSS fallback verified');
+
+assert(!Object.hasOwn(INK_COLOR_SWATCHES,'Hồng Magenta'),'no standalone Magenta swatch');
+assert(detectInkColor('SKU','Hồng Magenta')==='Hồng','legacy Magenta metadata merged');
+const magentaNames=['Mực in ZY PPG 309 ht Resisting Magenta','Mực in ZY SA 3038 ht Resisting Magenta','VIC INK 580 Magenta'];
+route('printing/solvent-based');
+assert(node('app').innerHTML.includes('<strong>Hồng</strong><span>10 sản phẩm</span>'),'solvent pink count 10');
+assert(!node('app').innerHTML.includes('Hồng Magenta'),'no Magenta color option or card');
+chooseWaterColor('Hồng');assert(ids().length===10,'10 filtered pink products');
+for(const name of magentaNames){const p=data.products.find(p=>p.name===name);assert(p&&ids().includes(p.id),'pink list includes '+name);route('p/'+p.id);assert(node('app').innerHTML.includes('<dd>Hồng</dd>'),'pink detail '+name);route('printing/solvent-based');chooseWaterColor('Hồng')}
+route('printing/water-based');assert(node('app').innerHTML.includes('<strong>Hồng</strong><span>9 sản phẩm</span>'),'water pink count 9');
+assert(!node('app').innerHTML.includes('Hồng Magenta'),'water no Magenta color');
+route('products');assert(!node('app').innerHTML.includes('Hồng Magenta'),'A-Z no Magenta color filter');
+console.log('Magenta merged into Pink: solvent 10, water 9; original names and explicit other metadata retained');

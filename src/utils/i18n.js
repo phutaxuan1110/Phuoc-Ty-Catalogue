@@ -18,7 +18,7 @@ export function applyStaticLanguage(){
  document.querySelectorAll('[data-i18n]').forEach(el=>{el.textContent=t(el.dataset.i18n)});
  document.querySelectorAll('[data-i18n-label]').forEach(el=>el.setAttribute('aria-label',t(el.dataset.i18nLabel)));
  document.querySelectorAll('[data-language]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.language===selected)));
- const review=document.getElementById('reviewLink');if(review)review.innerHTML=esc(t('navigation.review'))+secondary('Products Requiring Confirmation','chapter-english');
+ const review=document.getElementById('reviewLink');if(review)review.innerHTML=esc(t('navigation.review'));
  document.querySelector?.('meta[name="description"]')?.setAttribute('content',t('meta.description'));
  document.querySelector?.('meta[property="og:description"]')?.setAttribute('content',t('meta.ogDescription'));
 }

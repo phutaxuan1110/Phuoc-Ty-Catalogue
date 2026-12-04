@@ -1,6 +1,6 @@
-# Phước Tỷ Digital Catalogue — V2
+# Phước Tỷ Digital Catalogue — V3
 
-Catalogue 6 chương và trang Sản phẩm cần xác nhận. Dữ liệu 2.821 tên duy nhất từ sheet 01 Master của Master Product Classification V2 đã duyệt; 2.308 thuộc danh mục chính, 513 chờ xác nhận tại lần migration này. Tên số 7117 được chuyển thành chuỗi để hiển thị. Không đưa cột B, tồn kho, ghi chú nghiên cứu hoặc Excel nội bộ vào bản deploy. Nhóm biến thể dùng khóa băm từ khóa gom nhóm V2.
+Catalogue 10 chương, 8 danh mục chính và 27 danh mục con song ngữ. Master V3 được người dùng phê duyệt toàn bộ 2.070 phân loại chính thức và 751 hồ sơ cần xác nhận, tổng 2.821. Không dùng sản phẩm mẫu từ HTML tham chiếu. Không đưa workbook, dòng nguồn, tồn kho, lý do phân loại hoặc ghi chú duyệt vào website.
 
 ## Chạy và triển khai (khuyến nghị: static, không cần dependency)
 
@@ -21,12 +21,12 @@ GitHub: tạo repository, upload toàn bộ nội dung thư mục này (không u
 
 ## Cập nhật dữ liệu
 
-`src/data/products.json`: tên gốc, categoryId và subcategoryId (taxonomy tập trung tại src/catalogue/taxonomy.js), dòng, biến thể, màu/kích thước nhận diện theo tên. Không đổi ID nếu tên không đổi. Dữ liệu chưa xác nhận hiển thị ở #review, không đưa vào A–Z . 279 nhóm nhiều biến thể theo V2. Màu và hiệu ứng là gợi ý theo từ khóa, không phải đặc tính đã xác minh. Ảnh hiện có là hình minh họa, không phải ảnh SKU. Các nhóm mới chưa có ảnh xác minh nên dùng danh sách văn bản.
+`src/data/products.json`: dữ liệu sản phẩm công khai, giữ ID và tên gốc. `categoryId` và `subcategoryId` là mã chuỗi, `category` là nhãn danh mục con để hiển thị, `verificationStatus` là trạng thái công khai. Với hồ sơ cần xác nhận: `categoryId=review`, `subcategoryId=null`. `src/data/taxonomy.json` là cấu hình dùng chung. 
 
-`src/catalogue/runtime.js`: chương, điều hướng, danh sách, tìm kiếm, bộ lọc, phân trang, chi tiết, yêu thích, so sánh, báo giá dạng sao chép, thư viện hình ảnh. `src/styles/`: CSS gốc và bổ sung tab, phân trang. `public/assets/`: ảnh gốc.
+Khi tích hợp Master mới: lấy ID, tên, mã chính (G), mã con (J) từ sheet 01 Master và đối chiếu trạng thái duyệt; đối chiếu nhãn và quan hệ với sheet 11 Taxonomy V3. Ghép chính xác theo ID và tên; giữ metadata hợp lệ từ JSON trước đó; chỉ xuất trường công khai. Không dùng tên sản phẩm để tự phân loại. Không xuất các sheet Excel nội bộ. Kiểm tra tổng, ID duy nhất, tên gốc, nhóm chờ xác nhận và chạy smoke test.
 
-ID và localStorage V2 mới để tránh gán nhầm yêu thích/so sánh của 246 SKU cũ. Link chi tiết cũ không còn tương ứng; link chương mới dùng hash. Trang review công khai theo yêu cầu, không phải trang quản trị.
+`src/catalogue/runtime.js`: chương, tabs, routes, danh sách, tìm kiếm, bộ lọc, chi tiết, yêu thích, so sánh, thư viện hình ảnh. `src/styles/`: CSS. `public/assets/`: ảnh giữ nguyên. Local Storage vẫn dùng `pt-state-v2`; không đổi ID. Link chuẩn: `#cat-01/01.03`, `#cat-02/02.01`, `#p/<id>`; các link cũ được chuyển hướng an toàn. Trang review công khai theo yêu cầu. Không có giỏ báo giá.
 
 ## Kiểm thử
 
-`node scripts/smoke.mjs` chạy smoke test với DOM mô phỏng. Xem TEST-REPORT.md. Chưa triển khai thật lên GitHub/Vercel.
+`node scripts/smoke.mjs` chạy smoke test với DOM mô phỏng. Xem TEST-REPORT.md (V3). Chưa triển khai thật lên GitHub/Vercel.

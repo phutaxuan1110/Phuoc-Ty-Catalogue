@@ -33,3 +33,11 @@
 
 /* Keep bilingual sidebar links free of underlines in every interaction state. */
 #toc a,#toc a:hover,#toc a:focus,#toc a:focus-visible,#toc a:active,#toc a.active{ text-decoration:none }
+
+/* Global language control: native buttons, keyboard focus and wrapped toolbar. */
+.language-switch{display:inline-flex;margin-left:auto;flex-shrink:0;align-items:center;gap:0}
+.language-switch button{min-width:40px;min-height:36px;padding:5px 9px;border:1px solid #00476C;border-radius:0;color:#00476C;background:#fff;font-weight:500}
+.language-switch button+button{border-left:0}
+.language-switch button[aria-pressed=true]{background:#00476C;color:#fff;font-weight:600}
+.language-switch button:focus-visible{outline:2px solid #00476C;outline-offset:3px;z-index:1}
+@media(max-width:850px){.language-switch{margin-left:auto}.product-row-actions{flex-wrap:wrap}.product-table .product-action-cell{white-space:normal}}

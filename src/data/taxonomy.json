@@ -1,0 +1,263 @@
+[
+  {
+    "id": "01",
+    "vi": "Sản phẩm in",
+    "en": "Printing Products",
+    "chapter": 3,
+    "route": "cat-01",
+    "subcategories": [
+      {
+        "id": "01.01",
+        "parentId": "01",
+        "vi": "Mực gốc nước",
+        "en": "Water-based",
+        "order": 1
+      },
+      {
+        "id": "01.02",
+        "parentId": "01",
+        "vi": "Mực Plastisol",
+        "en": "Plastisol",
+        "order": 2
+      },
+      {
+        "id": "01.03",
+        "parentId": "01",
+        "vi": "Mực gốc dầu",
+        "en": "Solvent-based",
+        "order": 3
+      },
+      {
+        "id": "01.04",
+        "parentId": "01",
+        "vi": "Mực UV",
+        "en": "UV Inks",
+        "order": 4
+      },
+      {
+        "id": "01.05",
+        "parentId": "01",
+        "vi": "Tinh màu",
+        "en": "Pigment Pastes",
+        "order": 5
+      },
+      {
+        "id": "01.06",
+        "parentId": "01",
+        "vi": "Mực hiệu ứng đặc biệt",
+        "en": "Specialty Effect Inks",
+        "order": 6
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "vi": "Sản phẩm phủ & tạo hiệu ứng",
+    "en": "Coating",
+    "chapter": 4,
+    "route": "cat-02",
+    "subcategories": [
+      {
+        "id": "02.01",
+        "parentId": "02",
+        "vi": "Kim tuyến",
+        "en": "Glitter",
+        "order": 7
+      },
+      {
+        "id": "02.02",
+        "parentId": "02",
+        "vi": "Camai",
+        "en": "Pearlescent Pigments",
+        "order": 8
+      },
+      {
+        "id": "02.03",
+        "parentId": "02",
+        "vi": "Bột nhung",
+        "en": "Flock Powder",
+        "order": 9
+      },
+      {
+        "id": "02.04",
+        "parentId": "02",
+        "vi": "Nhũ kim loại",
+        "en": "Metallic Pigments",
+        "order": 10
+      },
+      {
+        "id": "02.05",
+        "parentId": "02",
+        "vi": "Bột đổi màu",
+        "en": "Thermochromic & Photochromic",
+        "order": 11
+      },
+      {
+        "id": "02.06",
+        "parentId": "02",
+        "vi": "Giấy ép nhũ",
+        "en": "Hot Stamping Foil",
+        "order": 12
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "vi": "Keo & hóa chất phụ trợ",
+    "en": "Adhesives & Auxiliary Chemicals",
+    "chapter": 5,
+    "route": "cat-03",
+    "subcategories": [
+      {
+        "id": "03.01",
+        "parentId": "03",
+        "vi": "Keo chụp bản & keo dán bàn",
+        "en": "Emulsions & Pallet Adhesives",
+        "order": 13
+      },
+      {
+        "id": "03.02",
+        "parentId": "03",
+        "vi": "Chất tăng bám & đóng rắn",
+        "en": "Adhesion Promoters & Hardeners",
+        "order": 14
+      },
+      {
+        "id": "03.03",
+        "parentId": "03",
+        "vi": "Phụ gia",
+        "en": "Additives",
+        "order": 15
+      },
+      {
+        "id": "03.04",
+        "parentId": "03",
+        "vi": "Hóa chất tẩy rửa",
+        "en": "Screen Cleaning",
+        "order": 16
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "vi": "Vật tư & dụng cụ ngành in",
+    "en": "Printing Supplies & Tools",
+    "chapter": 6,
+    "route": "cat-04",
+    "subcategories": [
+      {
+        "id": "04.01",
+        "parentId": "04",
+        "vi": "Khung & lưới",
+        "en": "Frames & Mesh",
+        "order": 17
+      },
+      {
+        "id": "04.02",
+        "parentId": "04",
+        "vi": "Dao gạt & băng keo",
+        "en": "Squeegees & Tapes",
+        "order": 18
+      },
+      {
+        "id": "04.03",
+        "parentId": "04",
+        "vi": "Phôi",
+        "en": "Blanks",
+        "order": 19
+      },
+      {
+        "id": "04.04",
+        "parentId": "04",
+        "vi": "Film, đèn chụp & máy sấy",
+        "en": "Film, Exposure & Curing",
+        "order": 20
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "vi": "Chuyển nhiệt",
+    "en": "Heat Transfer",
+    "chapter": 7,
+    "route": "cat-05",
+    "subcategories": [
+      {
+        "id": "05.01",
+        "parentId": "05",
+        "vi": "Film & mực chuyển nhiệt",
+        "en": "Film & DTF Inks",
+        "order": 21
+      },
+      {
+        "id": "05.02",
+        "parentId": "05",
+        "vi": "Bột keo nóng chảy",
+        "en": "Hot-melt Powder",
+        "order": 22
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "vi": "Dung môi",
+    "en": "Solvents",
+    "chapter": 8,
+    "route": "cat-06",
+    "subcategories": [
+      {
+        "id": "06.01",
+        "parentId": "06",
+        "vi": "Dung môi",
+        "en": "Solvents",
+        "order": 23
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "vi": "Masterbatch & phụ gia nhựa",
+    "en": "Plastic Masterbatch",
+    "chapter": 9,
+    "route": "cat-07",
+    "subcategories": [
+      {
+        "id": "07.01",
+        "parentId": "07",
+        "vi": "Masterbatch màu",
+        "en": "Color Masterbatch",
+        "order": 24
+      },
+      {
+        "id": "07.02",
+        "parentId": "07",
+        "vi": "Masterbatch hiệu ứng",
+        "en": "Effect Masterbatch",
+        "order": 25
+      },
+      {
+        "id": "07.03",
+        "parentId": "07",
+        "vi": "Phụ gia nhựa",
+        "en": "Functional Masterbatch",
+        "order": 26
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "vi": "Bột màu văn phòng phẩm",
+    "en": "Fluorescent Pigments for Stationery",
+    "chapter": 10,
+    "route": "cat-08",
+    "subcategories": [
+      {
+        "id": "08.01",
+        "parentId": "08",
+        "vi": "Bột huỳnh quang",
+        "en": "Fluorescent Pigment",
+        "order": 27
+      }
+    ]
+  }
+]

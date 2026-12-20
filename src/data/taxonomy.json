@@ -98,6 +98,13 @@
         "vi": "Giấy ép nhũ",
         "en": "Hot Stamping Foil",
         "order": 12
+      },
+      {
+        "id": "02.07",
+        "parentId": "02",
+        "vi": "Bột huỳnh quang",
+        "en": "Fluorescent Pigments",
+        "order": 7
       }
     ]
   },
@@ -172,6 +179,13 @@
         "vi": "Film, đèn chụp & máy sấy",
         "en": "Film, Exposure & Curing",
         "order": 20
+      },
+      {
+        "id": "04.05",
+        "parentId": "04",
+        "vi": "Khác",
+        "en": "Other Supplies",
+        "order": 5
       }
     ]
   },

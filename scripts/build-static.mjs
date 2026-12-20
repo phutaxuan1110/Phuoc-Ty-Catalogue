@@ -13,15 +13,16 @@ const data = Object.fromEntries(await Promise.all(names.map(async name => {
 })));
 if (!Array.isArray(data.taxonomy) || data.taxonomy.length !== 8 ||
     data.taxonomy.some(c => !Array.isArray(c.subcategories)) ||
-    data.taxonomy.flatMap(c => c.subcategories).length !== 27) {
-  throw new Error('Catalogue build: invalid V3 taxonomy (expected 8 categories and 27 subcategories)');
+    data.taxonomy.flatMap(c => c.subcategories).length !== 29) {
+  throw new Error('Catalogue build: invalid V3 taxonomy (expected 8 categories and 29 subcategories)');
 }
 const categories = new Map(data.taxonomy.map(c => [c.id, new Set(c.subcategories.map(s => s.id))]));
-if (categories.size !== 8 || new Set(data.taxonomy.flatMap(c => c.subcategories.map(s => s.id))).size !== 27 ||
+if (categories.size !== 8 || new Set(data.taxonomy.flatMap(c => c.subcategories.map(s => s.id))).size !== 29 ||
     data.taxonomy.some(c => c.subcategories.some(s => s.parentId !== c.id))) {
   throw new Error('Catalogue build: duplicate or inconsistent category identifiers');
 }
 if (!Array.isArray(data.products) || !data.products.length ||
+    new Set(data.products.map(p => p.name)).size !== data.products.length ||
     new Set(data.products.map(p => p.id)).size !== data.products.length ||
     data.products.some(p => !p.id || typeof p.name !== 'string' ||
       (p.categoryId === 'review' ? p.subcategoryId != null : !categories.get(p.categoryId)?.has(p.subcategoryId)))) {

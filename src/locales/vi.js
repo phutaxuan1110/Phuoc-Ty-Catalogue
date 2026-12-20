@@ -1,5 +1,6 @@
 export default {
   "navigation.review": "Sản phẩm cần xác nhận",
+  "review.empty": "Hiện không có sản phẩm cần xác nhận.",
   "review.notice": "{count} chưa xác nhận. Không dùng danh sách này để xác nhận tình trạng kinh doanh hoặc thông số kỹ thuật.",
   "compare.title": "So sánh sản phẩm",
   "compare.hint": "So sánh tối đa 4 sản phẩm. Giá trị thiếu không được xem là khác biệt về hiệu năng.",

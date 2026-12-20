@@ -1,5 +1,6 @@
 export default {
   "navigation.review": "Products Requiring Confirmation",
+  "review.empty": "No products are awaiting confirmation.",
   "review.notice": "{count} pending confirmation. Do not use this list to confirm commercial availability or technical specifications.",
   "compare.title": "Compare Products",
   "compare.hint": "Compare up to 4 products. Missing values should not be interpreted as performance differences.",
